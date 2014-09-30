@@ -1,5 +1,3 @@
-Contributing
-============
 
 We welcome pull requests; please take a moment to go through our code and style guide. Note that not all existing code follows these; however all new code should.
 
