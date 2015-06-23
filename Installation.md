@@ -9,7 +9,7 @@
 # Other Information
 * [Known Issues](#known-issues)
 
-## Installing on Max
+## Installing on Mac
 Installer location
 ### System requirements
 
