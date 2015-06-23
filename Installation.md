@@ -1,0 +1,21 @@
+# Installing/Building Inselect
+
+***
+
+# Installing
+* [Mac](#installing-on-mac)
+* [Windows](#installing-on-windows)
+
+# Other Information
+* [Known Issues](#known-issues)
+
+## Installing on Max
+Installer location
+### System requirements
+
+## Installing on Windows
+Installer location
+### System requirements
+64-bit Windows 7 or later
+minimum 4GB RAM (depending on image size)
+We do not officially support 32-bit Windows due to limitations in OpenCV!
