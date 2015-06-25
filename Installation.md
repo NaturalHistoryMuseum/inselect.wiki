@@ -17,7 +17,7 @@ A pre-built Windows installer of Inselect can be downloaded from the [releases p
 ### System requirements
 * 64-bit Windows 7 or later
 * minimum 4GB RAM (depending on image size)
-* Note: We do not officially support 32-bit Windows due to limitations in OpenCV!
+* **Note**: We do not officially support 32-bit Windows due to limitations in OpenCV!
 
 ## Known Issues
 * Memory issue on 32-bit Windows <https://github.com/NaturalHistoryMuseum/inselect/issues/38>
