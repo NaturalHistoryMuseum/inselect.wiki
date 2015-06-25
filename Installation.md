@@ -21,3 +21,4 @@ Installer location
 * Note: We do not officially support 32-bit Windows due to limitations in OpenCV!
 
 ## Known Issues
+* Memory issue on 32-bit Windows <https://github.com/NaturalHistoryMuseum/inselect/issues/38>
