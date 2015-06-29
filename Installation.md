@@ -1,5 +1,5 @@
 # Installing/Building Inselect
-We have done limited testing outside of the (virtual) machines available to us.
+The following pages give instructions on installing the correct version of Inselect and any known issues specific to an operating system. We have given some system requirements but not that we have undertaken limited testing outside of the (virtual) machines available to us.
 
 # Installing
 * [Mac](#installing-on-mac)
