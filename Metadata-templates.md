@@ -6,3 +6,11 @@ You can get the latest release of all these templates from [GitHub](https://gith
 
 ## Contributing template files
 For the same reasons as making our software open-source, we think that there is great benefit in having the template files public and easily accessible and we propose to add templates for your workflows, should you require them, to the [GitHub repository](https://github.com/NaturalHistoryMuseum/inselect-templates/releases). Having all the template files in this repository makes it possible for a future release of Inselect to connect to the GitHub repository and directly fetch the current versions of templates, which will make it easier to disseminate changes in templates and to keep computers in sync.
+
+## Core Template Data
+There are five top level keys:
+* **Name**
+* **Thumbnail width pixels**
+* **Cropped file suffix**
+* **Object label**
+* **Fields**
