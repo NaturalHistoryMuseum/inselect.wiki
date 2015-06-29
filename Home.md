@@ -8,7 +8,5 @@ In future releases we plan to add tools for image analysis and support more kind
 
 The current alpha release is **v0.1.14**
 
+### [[Documentation|Documentation]]
 ### [[Installing|Installation]]
-### [[FAQ]]
-### [[Logos]]
-### [[Resources]]
