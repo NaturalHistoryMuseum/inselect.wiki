@@ -9,8 +9,17 @@ For the same reasons as making our software open-source, we think that there is 
 
 ## Core Template Data
 There are five top level keys:
-* **Name**
+* **Name** - the name of the template as it will appear in Inselect
 * **Thumbnail width pixels**
 * **Cropped file suffix**
-* **Object label**
-* **Fields**
+* **Object label** - the naming convention of cropped files (which can refer to field values)
+* **Fields** - data entry fields for the Inselect user (see *[Fields](#fields)
+
+## Fields
+Fields allow a user to record data about an image in the Objects view. They can consist of the following:
+* Name
+* Label
+* URI
+* Mandatory
+* Choices with data
+* Regex parser
