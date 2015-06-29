@@ -17,9 +17,9 @@ There are five top level keys:
 
 ## Fields
 Fields allow a user to record data about an image in the Objects view. They can consist of the following:
-* Name
-* Label
-* URI
-* Mandatory
-* Choices with data
-* Regex parser
+* Name - **(Mandatory)**
+* Label - **(Mandatory)**
+* [URI](https://en.wikipedia.org/wiki/Uniform_resource_identifier) - **(Optional)** Used for defining a specific syntax or a namespace (e.g. Darwin Core classes)
+* Mandatory - **(Optional)**
+* Choices with data - **(Optional)**
+* Regex parser - **(Optional)**
