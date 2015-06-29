@@ -1,6 +1,5 @@
 # Installing/Building Inselect
-
-***
+We have done limited testing outside of the (virtual) machines available to us.
 
 # Installing
 * [Mac](#installing-on-mac)
