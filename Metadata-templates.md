@@ -65,8 +65,8 @@ Required.
     * `Label`
         Optional. Will be displayed in the UI instead of `Name`
 
-    * `URI`
-        Optional. Should be a valid URL.
+    * `[URI](https://en.wikipedia.org/wiki/Uniform_resource_identifier)`
+        Optional. Should be a valid URL. Used for defining a specific syntax or a namespace (e.g. Darwin Core classes)
 
     * `Mandatory`
         Optional. Should be either `true` or `false`. If `true` the user must
