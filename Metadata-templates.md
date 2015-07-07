@@ -17,18 +17,6 @@ There are five top level keys:
 
 ## Fields
 Fields allow a user to record data about an image in the Objects view. They can consist of the following:
-* Name - **(Mandatory)**
-* Label - **(Optional)**
-* [URI](https://en.wikipedia.org/wiki/Uniform_resource_identifier) - **(Optional)** Used for defining a specific syntax or a namespace (e.g. Darwin Core classes)
-* Mandatory - **(Optional)**
-* Choices with data - **(Optional)**
-* Regex parser - **(Optional)**
-
-
-# inselect-templates
-
-Templates for [Inselect](https://github.com/NaturalHistoryMuseum/inselect).
-Templates are written in [YAML](https://en.wikipedia.org/wiki/YAML).
 
 * `Name`
 Required.
@@ -65,7 +53,7 @@ Required.
     * `Label`
         Optional. Will be displayed in the UI instead of `Name`
 
-    * `[URI](https://en.wikipedia.org/wiki/Uniform_resource_identifier)`
+    * `URI`
         Optional. Should be a valid URL. Used for defining a specific syntax or a namespace (e.g. Darwin Core classes)
 
     * `Mandatory`
