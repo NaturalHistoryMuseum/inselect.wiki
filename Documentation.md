@@ -16,4 +16,6 @@ Inselect can be used for the digitisation of many kinds of museum specimens. We 
 
 ## Institutions Using Inselect
 * AMNH, New York for slide digitisation
+* CSIRO, ???
 * NHM, London for slides and pinned insect digitisation
+* USNM, ???
