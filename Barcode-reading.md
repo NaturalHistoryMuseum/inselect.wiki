@@ -11,7 +11,7 @@ The "Read barcodes" command will set each box's "Catalog number" metadata field 
 
 ## Specific instructions for installing and configuring ClearImage
 * Install the latest version of Inselect
-* Download ClearImage from [Inlite's website](http://www.inliteresearch.com/barcode-recognition-sdk.php)
+* Download and install ClearImage from [Inlite's website](http://www.inliteresearch.com/barcode-recognition-sdk.php)
 * Run the ClearImage Inlite Control Center once (for testing registration or configuration should not be required) and close
 * Download either `library-0.1.17-32.zip` (if you are using 32-bit Windows) or `library-0.1.17-64.zip` (if you are using 64-bit Windows) below
 * Rename the file that you downloaded to `library.zip`
