@@ -9,9 +9,6 @@ The "Read barcodes" command will set each box's "Catalog number" metadata field 
 
 **Note**: Inlite ClearImage Barcode Recognition SDK (from here on ClearImage) needs to be manually installed by the user as it's a commercial library. While the ClearImage SDK is free for development and testing, production use of the software requires a license. We have included support for ClearImage because it is quicker and more reliable at reading barcodes compared to the open source alternatives.
 
-## Configuring Inselect to read barcode
-
-
 ## Specific instructions for installing and configuring ClearImage
 * Install the latest version of Inselect
 * Download ClearImage from [Inlite's website](http://www.inliteresearch.com/barcode-recognition-sdk.php)
